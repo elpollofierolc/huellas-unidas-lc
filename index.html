@@ -5,7 +5,7 @@
 <script>
 const sections=[['inicio','Resumen'],['perros','Perritos'],['salud','Salud'],['alimentacion','Alimentación'],['aportes','Aportes'],['inventario','Inventario'],['tareas','Tareas'],['contactos','Contactos'],['documentos','Registro']];
 const blank={dogs:[],health:[],food:[],donations:[],stock:[],tasks:[],contacts:[],docs:[]};
-let db={...blank,...JSON.parse(localStorage.getItem('huellas-lc-data')||'{}')};let page='inicio';
+let db;try{const stored=JSON.parse(localStorage.getItem('huellas-lc-data')||'{}');db={...blank,...(stored&&typeof stored==='object'&&!Array.isArray(stored)?stored:{})};for(const k of Object.keys(blank)){if(!Array.isArray(db[k]))db[k]=[]}}catch(err){db={...blank};console.error('No se pudieron leer los datos locales:',err)}let page='inicio';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(){localStorage.setItem('huellas-lc-data',JSON.stringify(db));render()}
 function nav(){document.querySelector('#nav').innerHTML=sections.map(([id,n])=>'<button class="'+(id===page?'active':'')+'" onclick="go(\''+id+'\')">'+n+'</button>').join('')}
