@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="t d"><title id="t">Huellas Unidas LC · Unidos por su bienestar</title><desc id="d">Corazón rojo con dos perros azul marino y el nombre Huellas Unidas LC.</desc><defs><filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#071b32" flood-opacity=".35"/></filter></defs><g filter="url(#shadow)"><path d="M205 302C155 260 55 177 55 104 55 38 135 10 195 63c18 16 30 36 40 53 10-17 22-37 40-53 60-53 140-25 140 41 0 73-100 156-150 198-19 16-41 16-60 0Z" fill="none" stroke="#E51D35" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><g fill="#F8FAFC" stroke="#12365C" stroke-width="8" stroke-linejoin="round"><path d="M126 228c-12-29-3-70 22-88 18-14 44-12 60 2 20 17 23 47 13 69l-2 26c-2 22-20 39-43 39h-17c-18 0-32-13-33-31Z"/><path d="M260 226c-10-26-4-62 18-79 18-14 43-12 58 2 18 16 22 42 14 64l-2 25c-2 20-18 35-38 35h-18c-16 0-29-12-30-28Z"/></g><g fill="#12365C"><path d="M137 157 115 121l38 10M195 147l28-37 7 48M270 158l-18-34 36 11M331 153l25-29 7 42"/></g><g fill="#12365C"><ellipse cx="181" cy="215" rx="7" ry="9"/><ellipse cx="306" cy="211" rx="7" ry="9"/></g><path d="M157 239q24 21 47 0M284 235q22 18 42 0" fill="none" stroke="#12365C" stroke-width="7" stroke-linecap="round"/></g><text x="470" y="146" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#FFE36A" stroke="#12365C" stroke-width="2" paint-order="stroke">Huellas</text><text x="470" y="232" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#FFE36A" stroke="#12365C" stroke-width="2" paint-order="stroke">Unidas LC</text><path d="M472 260H950" stroke="#E51D35" stroke-width="8" stroke-linecap="round"/><text x="474" y="318" font-family="Georgia,serif" font-size="42" font-style="italic" font-weight="700" fill="#FFE36A" stroke="#12365C" stroke-width="1.2" paint-order="stroke">Unidos por su bienestar</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" role="img" aria-labelledby="t d">
+<title id="t">Huellas Unidas LC — por su bienestar</title><desc id="d">Emblema azul con silueta de perro, huella y nombre de la iniciativa de bienestar animal.</desc>
+<rect width="1100" height="360" rx="30" fill="#174A7E"/>
+<g transform="translate(30 22)">
+ <path d="M155 8 285 55v95c0 88-57 145-130 174C82 295 25 238 25 150V55Z" fill="#F7D64A" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M93 204c-13-23-16-56-4-83 10-23 31-40 56-42 20-2 37 7 48 22l20 27 39 7c14 3 24 15 24 29 0 13-9 24-21 28l-24 8-12 30c-9 22-30 36-54 36h-27c-19 0-36-9-45-25Z" fill="#174A7E"/>
+ <path d="m91 104-22-32 43 13M183 101l20-37 15 48" fill="#174A7E"/>
+ <circle cx="207" cy="151" r="6" fill="#fff"/>
+ <path d="M227 174q-15 10-29 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+ <g transform="translate(74 226)" fill="#E21D36">
+  <ellipse cx="12" cy="0" rx="10" ry="15" transform="rotate(-28 12 0)"/>
+  <ellipse cx="38" cy="-10" rx="10" ry="15" transform="rotate(-8 38 -10)"/>
+  <ellipse cx="64" cy="0" rx="10" ry="15" transform="rotate(28 64 0)"/>
+  <path d="M38 13C18 13 9 29 16 43c5 11 17 15 22 22 6-7 18-11 23-22 7-14-2-30-23-30Z"/>
+ </g>
+</g>
+<text x="365" y="142" font-family="Arial,Helvetica,sans-serif" font-size="94" font-weight="800" fill="#F7D64A">Huellas Unidas LC</text>
+<path d="M370 174H1040" stroke="#E21D36" stroke-width="9" stroke-linecap="round"/>
+<text x="372" y="239" font-family="Georgia,serif" font-size="53" font-style="italic" font-weight="700" fill="#fff">Por su bienestar</text>
+<text x="375" y="302" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#fff">CUIDADO  ·  ALIMENTACIÓN  ·  SALUD ANIMAL</text>
+</svg>
