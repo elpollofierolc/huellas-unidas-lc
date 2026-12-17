@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
-<title id="title">Huellas Unidas por el Bienestar Animal</title>
-<desc id="desc">Corazón rojo que rodea una casa, cuatro perros y un gato; nombre Huellas Unidas y lema por el Bienestar Animal.</desc>
+<title id="title">Huellas Unidas LC – por su Bienestar</title>
+<desc id="desc">Corazón que reúne animales y el nombre Huellas Unidas LC, por su Bienestar.</desc>
 <rect width="900" height="300" rx="24" fill="#fff"/>
 <path d="M48 150C8 105 22 36 86 25c39-7 68 13 87 47 19-34 48-54 87-47 64 11 78 80 38 125-27 31-77 73-125 110C125 223 75 181 48 150Z" fill="none" stroke="#e51c2a" stroke-width="15" stroke-linecap="round"/>
 <path d="M67 106 173 35 279 106" fill="none" stroke="#12335f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
@@ -14,9 +14,9 @@
 <g fill="#b9b0a4"><path d="M205 177q-2-26 23-26 25 0 23 26v18h-46z"/><path d="M207 153l-4-20 18 12m27 8 5-20-19 12" /></g>
 </g>
 <g fill="#fff"><circle cx="93" cy="142" r="4"/><circle cx="167" cy="132" r="4"/><circle cx="240" cy="145" r="4"/><circle cx="169" cy="163" r="3"/><circle cx="228" cy="166" r="3"/></g>
-<text x="330" y="112" font-family="Arial,sans-serif" font-size="82" font-weight="800" fill="#12335f">Huellas</text>
-<text x="330" y="194" font-family="Arial,sans-serif" font-size="82" font-weight="800" fill="#12335f">Unidas</text>
-<text x="336" y="235" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="700" fill="#12335f">por el Bienestar Animal</text>
+<text x="330" y="112" font-family="Arial,sans-serif" font-size="74" font-weight="800" fill="#12335f">Huellas</text>
+<text x="330" y="194" font-family="Arial,sans-serif" font-size="74" font-weight="800" fill="#12335f">Unidas LC</text>
+<text x="336" y="235" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="700" fill="#12335f">por su Bienestar</text>
 <path d="M335 250H850" stroke="#e51c2a" stroke-width="8" stroke-linecap="round"/>
-<text x="337" y="284" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#12335f">Rescate · Protección · Cuidado · Adopción</text>
+<text x="337" y="284" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#12335f"></text>
 </svg>
